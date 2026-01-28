@@ -1,0 +1,79 @@
+basic:
+  name: 山田 太郎
+  email: yamada.taro@example.com
+  phone: 090-1234-5678
+  location: 東京都
+  experience: 5年
+  summary: フルスタックエンジニアとしてWebアプリケーション開発に従事。フロントエンドからバックエンドまで幅広く対応可能。
+
+skills:
+  - category: プログラミング言語
+    items:
+      - name: TypeScript
+        years: 3
+        level: 中級
+        description: 業務で3年間使用、Reactプロジェクトで採用
+      - name: Python
+        years: 2
+        level: 中級
+        description: バックエンドAPI開発、データ分析で使用
+      - name: Go
+        years: 1
+        level: 初級
+        description: マイクロサービスの一部で使用
+        
+  - category: フレームワーク/ライブラリ
+    items:
+      - name: React
+        years: 3
+        level: 中級
+        description: 複数のSPA開発経験あり
+      - name: Next.js
+        years: 2
+        level: 中級
+        description: SSR/SSGを使用した本番サイト構築経験
+      - name: Express.js
+        years: 2
+        level: 中級
+        description: REST API開発で使用
+      - name: FastAPI
+        years: 1
+        level: 中級
+        description: 高速なAPI開発に採用
+        
+  - category: インフラ/ツール
+    items:
+      - name: Docker
+        years: 2
+        level: 中級
+        description: コンテナ化、本番環境構築経験あり
+      - name: AWS
+        years: 2
+        level: 中級
+        description: EC2, S3, RDS, Lambdaを使用
+      - name: Git
+        years: 5
+        level: 上級
+        description: チーム開発での運用経験豊富
+      - name: GitHub Actions
+        years: 1
+        level: 中級
+        description: CI/CDパイプライン構築
+
+experiences:
+  - company: A社株式会社
+    period: 2020年4月 - 2024年3月
+    role: フルスタックエンジニア
+    description: |
+      ECサイトのフロントエンド・バックエンド開発を担当。
+      React + TypeScriptを使用したSPA開発、Node.js/ExpressによるAPI設計・実装。
+      Dockerによる環境構築、AWSでのインフラ管理も担当。
+      パフォーマンス改善によりページ読み込み時間を40%削減。
+
+  - company: B社株式会社
+    period: 2018年4月 - 2020年3月
+    role: バックエンドエンジニア
+    description: |
+      社内業務システムのバックエンド開発を担当。
+      Python/Djangoを使用したAPI開発、データベース設計。
+      既存システムのリファクタリングにより処理速度を30%向上。
